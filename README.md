@@ -42,6 +42,21 @@ and understand.
 
 ------------------------------------------------------------------------
 
+## 📸 Application Screenshots
+
+### Student Chat
+
+Ask questions about college documents and receive context-aware answers with source citations.
+
+![CampusGPT Student Chat](screenshots/student-chat.webp)
+
+### Admin Dashboard
+
+Upload, categorize, index, and manage college PDF documents through the admin dashboard.
+
+![CampusGPT Admin Dashboard](screenshots/admin-dashboard.webp)
+
+
 ## 🏗️ System Architecture
 
 CampusGPT follows a Retrieval-Augmented Generation pipeline.
