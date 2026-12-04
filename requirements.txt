@@ -1,0 +1,7 @@
+psycopg[binary]
+python-dotenv
+streamlit
+ollama
+pymupdf
+pgvector
+sentence-transformers
