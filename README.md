@@ -48,14 +48,13 @@ and understand.
 
 Ask questions about college documents and receive context-aware answers with source citations.
 
-![CampusGPT Student Chat](screenshots/student-chat.webp)
+![CampusGPT Student Chat](screenshots/student-chat.png)
 
 ### Admin Dashboard
 
 Upload, categorize, index, and manage college PDF documents through the admin dashboard.
 
-![CampusGPT Admin Dashboard](screenshots/admin-dashboard.webp)
-
+![CampusGPT Admin Dashboard](screenshots/admin-dashboard.png)
 
 ## 🏗️ System Architecture
 
